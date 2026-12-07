@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "reimplemented",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "cocogitto/cocogitto-action",
+    "synced_tag": "v4.1.0",
+    "synced_commit": "9a9fe03b31c47444290c0d7f9b1ee1b44ee13f20",
+    "archived": false
+  }
+}
